@@ -374,10 +374,14 @@ for column, label, value in [
 # ---------------------------------------------------------------------
 # Prediction form
 # ---------------------------------------------------------------------
-st.markdown('<div class="section-title">👨‍🎓 Student profile</div>', unsafe_allow_html=True)
 st.markdown(
-    '<div class="section-subtitle">Provide the student's details to estimate a package.</div>',
-    unsafe_allow_html=True,
+    '<div class="section-title">👨‍🎓 Student profile</div>',
+    unsafe_allow_html=True
+)
+
+st.markdown(
+    "<div class='section-subtitle'>Provide the student's details to estimate a package.</div>",
+    unsafe_allow_html=True
 )
 
 with st.container(border=True):
